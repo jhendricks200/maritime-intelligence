@@ -221,6 +221,7 @@ gitleaks git --no-banner --redact && gitleaks dir . --no-banner --redact
 ## Data Sources and Attribution
 
 - **AIS Telemetry (Public Demo Architecture):** [Open Waters](https://openwaters.io/) keyless AIS stream (largely relayed from [AISHub](https://www.aishub.net/)). Note that [AISHub terms](https://www.aishub.net/terms) distinguish on-screen credited display from raw position redistribution and introduce updated terms on `2027-01-01` for existing members; see also the [Open Waters License FAQ](https://openwaters.io/ais/faq/license/).
+- **Live Streaming Upstream (`aisstream.io` Sunset):** The private watcher's WebSocket client (`ingest.py`) targets `wss://stream.aisstream.io/v0/stream`, which is scheduled to shut down on `2026-12-31` UTC and has disabled new API key sign-ups. [Open Waters AIS](https://openwaters.io/ais/alternatives/aisstream/) provides an AISStream-compatible endpoint (`wss://ais.openwaters.io/v0/stream`) that accepts the same subscription schema and `APIKey` field for live ingestion.
 - **Sanctions Listings:** US Department of the Treasury [OFAC Specially Designated Nationals (SDN) List](https://sanctionslistservice.ofac.treas.gov/Home/SdnList) and European Union Regulation (EU) 833/2014 consolidated texts (`watchlist.yaml`, `data/cohorts/`).
 - **Basemap:** [OpenFreeMap](https://openfreemap.org/), © OpenMapTiles, © OpenStreetMap contributors.
 - **Private Pipeline Sources (Not in Public Demo):**
@@ -235,6 +236,7 @@ On-screen attribution links (`AISHub contributors`, `Open Waters AIS`, `OFAC SDN
 
 - **Self-Reported Telemetry:** AIS vessel names, IMOs, flags, destinations, draughts, speeds, and coordinates are broadcast by vessel transponders and can be inaccurate, stale, or spoofed. Receiver outages bias observed silence and coverage.
 - **Thin Keyless Relay Resolution:** The Hormuz keyless AIS stream averaged ~2 updates/hour per ship—sufficient to observe static identity broadcasts but insufficient to verify STS meetings or AIS shutdowns.
+- **Upcoming `aisstream.io` Shutdown (`2026-12-31` UTC):** `ingest.py` still defaults to `wss://stream.aisstream.io/v0/stream` and `aisstream.io` no longer issues new keys; running live WebSocket collection after December 31, 2026 requires pointing the client at a compatible stream such as Open Waters AIS (`wss://ais.openwaters.io/v0/stream`). Synthetic demos and mock/database tests are unaffected.
 - **Aggregated GFW SAR Summaries:** The GFW 4Wings SAR report returns `0.01°` grid-cell counts rather than exact hull detections or timestamps; Phase-level SAR-to-dark-vessel cross-matching (`sar` anomalies) intentionally remains disabled.
 - **Catalogue-Only Imagery Lookup:** `satellite.py` indexes scene footprints and tile-wide cloud percentages without downloading or inspecting imagery pixels.
 - **Approximate Spatial Polygons & MMSI MIDs:** Anchorage exclusion boxes are inherited noise-suppression rectangles rather than surveyed hydrographic anchorage boundaries; MMSI MID codes indicate transmitter assignment rather than verified ship registry.

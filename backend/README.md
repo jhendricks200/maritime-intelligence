@@ -46,7 +46,7 @@ See [`.env.example`](.env.example).
 
 | Variable | Meaning |
 | --- | --- |
-| `AISSTREAM_API_KEY` | AISStream.io API key. Required only when `MOCK_AIS=0`. |
+| `AISSTREAM_API_KEY` | AISStream.io API key (required only when `MOCK_AIS=0`). Note: `aisstream.io` shuts down `2026-12-31` UTC and no longer issues keys; [Open Waters AIS](https://openwaters.io/ais/alternatives/aisstream/) provides a drop-in compatible endpoint (`wss://ais.openwaters.io/v0/stream`). |
 | `DATABASE_URL` | PostgreSQL DSN (matches `docker-compose.yml`). |
 | `MOCK_AIS` | `1` runs the synthetic feeder; `0` opens live AISStream WebSockets. |
 | `GFW_API_TOKEN` | Optional Global Fishing Watch v3 token for non-commercial polling when `MOCK_AIS=0`. |
