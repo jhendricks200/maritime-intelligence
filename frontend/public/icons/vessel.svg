@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!--
+    Classic AIS chevron marker, bow pointing UP (north = 0°).
+    fill="white" required for MapLibre SDF alpha-channel processing.
+    Rotation via icon-rotate with COG aligns correctly.
+  -->
+  <path
+    d="M12,2 L21,22 L12,17 L3,22 Z"
+    fill="white"
+  />
+</svg>

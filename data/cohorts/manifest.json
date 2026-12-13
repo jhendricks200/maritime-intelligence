@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-09-19T16:30:02Z",
+  "records_file": "verified.json",
+  "records_sha256": "983949f256efd049413576d1fe3819b1254d37e4e8cdf02033b29d72dba6e019",
+  "source_snapshots": [
+    {
+      "path": "data/sanctions/ofac-sdn.csv",
+      "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+      "sha256": "2739bd07a7401aa19930b959e3665772b900924fd54a0d63fd41d20d459f9dce",
+      "retrieved_at": "2026-09-19T16:30:02Z"
+    },
+    {
+      "path": "data/sanctions/eu-regulation-833-2014-2026-07-17.html",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/833/2026-07-17/eng/html",
+      "sha256": "927172bb891005999006930182d2d47f450e53b710cec5e40344582a06d51b88",
+      "retrieved_at": "2026-09-19T16:30:02Z"
+    }
+  ],
+  "scope_note": "Source identity validation only. Archived source names are reproduced verbatim and are not represented as current names. A verified IMO does not independently verify reported location, cargo, flag, ballast condition, or cohort membership; the JUN MA label is not supported for IMO 9353113 by the cited EU entry."
+}

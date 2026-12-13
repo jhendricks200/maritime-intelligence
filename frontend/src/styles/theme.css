@@ -1,0 +1,185 @@
+/* ==========================================================================
+   Strait of Hormuz: Sanctioned Tanker Identity Demo
+   Swiss Daylight Hydrographic Atlas Design System
+   Two font families, three body sizes, one deliberate vermilion accent.
+   ========================================================================== */
+
+:root {
+  /* Hydrographic atlas surfaces */
+  --sea: #d8e4ee;
+  --sea-deep: #c4d6e5;
+  --land: #f2efe8;
+  --paper: rgba(251, 250, 247, 0.94);
+  --paper-solid: #fbfaf7;
+  --paper-tint: #f2f0ea;
+  --paper-hover: #eae7df;
+
+  /* Ink hierarchy (WCAG AA/AAA on paper) */
+  --ink: #11161d;
+  --ink-2: #36424f;
+  --ink-muted: #556372;
+
+  /* One primary deliberate signal accent + neutral fleet slate */
+  --signal: #d6301d;
+  --signal-hover: #b62313;
+  --signal-soft: rgba(214, 48, 29, 0.09);
+  --signal-line: rgba(214, 48, 29, 0.30);
+  --slate: #5c6c7d;
+
+  /* Hairlines & architectural elevation */
+  --border: rgba(17, 22, 29, 0.11);
+  --border-strong: rgba(17, 22, 29, 0.22);
+  --shadow-sheet:
+    0 18px 46px -12px rgba(17, 22, 29, 0.15),
+    0 2px 6px rgba(17, 22, 29, 0.06);
+
+  /* Signal gap diagonal hatching (honest empty interval) */
+  --gap-hatch: repeating-linear-gradient(
+    -45deg,
+    rgba(214, 48, 29, 0.18) 0 3px,
+    rgba(216, 228, 238, 0.55) 3px 7px
+  );
+
+  /* Geometry */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+
+  /* Strict 2-font architecture (tabular-nums for numeric data) */
+  --font-display: "Space Grotesk", "Helvetica Neue", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ui: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Strict 3 body scale steps (hero display H1 exempt) */
+  --text-sm: 13px;
+  --text-body: 14.5px;
+  --text-sub: 17px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--sea);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition:
+    background-color 180ms var(--ease-out),
+    border-color 180ms var(--ease-out),
+    color 180ms var(--ease-out),
+    transform 180ms var(--ease-out),
+    opacity 180ms var(--ease-out);
+}
+
+button:hover:not(:disabled) {
+  background-color: var(--paper-hover);
+  border-color: var(--border-strong);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.paper-sheet {
+  background: var(--paper);
+  backdrop-filter: blur(18px) saturate(115%);
+  -webkit-backdrop-filter: blur(18px) saturate(115%);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sheet);
+}
+
+.display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(17, 22, 29, 0.16);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(214, 48, 29, 0.42);
+}
+
+/* Light-atlas MapLibre attribution — always clear of right-hand card on all 3 acts */
+.maplibregl-ctrl-bottom-right {
+  right: 488px !important;
+  bottom: 14px !important;
+  z-index: 40 !important;
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(251, 250, 247, 0.92) !important;
+  color: var(--ink-2) !important;
+  border: 1px solid var(--border) !important;
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+  padding: 4px 10px !important;
+  border-radius: 7px !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: var(--ink) !important;
+  text-decoration: none;
+}
+
+.maplibregl-ctrl-attrib a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+  .maplibregl-ctrl-bottom-right {
+    right: 12px !important;
+    bottom: calc(58vh + 16px) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,4093 @@
+{
+ "/api/leads": {
+  "demo": null,
+  "leads": [
+   {
+    "broadcast_name": "SYN BIRCH",
+    "decision": null,
+    "id": "h1000100",
+    "imo": 1000100,
+    "kind": "identity",
+    "listed_name": "SYN ALDER",
+    "name_differs": true,
+    "title": "SYN BIRCH, listed as SYN ALDER"
+   },
+   {
+    "broadcast_name": "SYN DUNE",
+    "decision": null,
+    "id": "h1000112",
+    "imo": 1000112,
+    "kind": "identity",
+    "listed_name": "SYN CORAL",
+    "name_differs": true,
+    "title": "SYN DUNE, listed as SYN CORAL"
+   },
+   {
+    "broadcast_name": "SYN FJORD",
+    "decision": null,
+    "id": "h1000124",
+    "imo": 1000124,
+    "kind": "identity",
+    "listed_name": "SYN EMBER",
+    "name_differs": true,
+    "title": "SYN FJORD, listed as SYN EMBER"
+   },
+   {
+    "broadcast_name": "SYN GARNET",
+    "decision": null,
+    "id": "h1000136",
+    "imo": 1000136,
+    "kind": "identity",
+    "listed_name": "SYN GARNET",
+    "name_differs": false,
+    "title": "SYN GARNET, listed under the same name"
+   },
+   {
+    "broadcast_name": "SYN ISLE",
+    "decision": null,
+    "id": "h1000148",
+    "imo": 1000148,
+    "kind": "identity",
+    "listed_name": "SYN HARBOR",
+    "name_differs": true,
+    "title": "SYN ISLE, listed as SYN HARBOR"
+   },
+   {
+    "broadcast_name": "SYN KESTREL",
+    "decision": null,
+    "id": "h1000150",
+    "imo": 1000150,
+    "kind": "identity",
+    "listed_name": "SYN JUNIPER",
+    "name_differs": true,
+    "title": "SYN KESTREL, listed as SYN JUNIPER"
+   },
+   {
+    "broadcast_name": "SYN LAGOON",
+    "decision": null,
+    "id": "h1000162",
+    "imo": 1000162,
+    "kind": "identity",
+    "listed_name": "SYN LAGOON",
+    "name_differs": false,
+    "title": "SYN LAGOON, listed under the same name"
+   },
+   {
+    "broadcast_name": "SYN NORTHWIND",
+    "decision": null,
+    "id": "h1000174",
+    "imo": 1000174,
+    "kind": "identity",
+    "listed_name": "SYN MERIDIAN",
+    "name_differs": true,
+    "title": "SYN NORTHWIND, listed as SYN MERIDIAN"
+   },
+   {
+    "broadcast_name": "SYN PELICAN",
+    "decision": null,
+    "id": "h1000186",
+    "imo": 1000186,
+    "kind": "identity",
+    "listed_name": "SYN OPAL",
+    "name_differs": true,
+    "title": "SYN PELICAN, listed as SYN OPAL"
+   },
+   {
+    "broadcast_name": "SYN RAVEN",
+    "decision": null,
+    "id": "h1000198",
+    "imo": 1000198,
+    "kind": "identity",
+    "listed_name": "SYN QUARTZ",
+    "name_differs": true,
+    "title": "SYN RAVEN, listed as SYN QUARTZ"
+   },
+   {
+    "broadcast_name": "SYN TIDEWATER EXPLORER",
+    "decision": null,
+    "id": "h1000203",
+    "imo": 1000203,
+    "kind": "identity",
+    "listed_name": "SYN SABLE",
+    "name_differs": true,
+    "title": "SYN TIDEWATER EXPLORER, listed as SYN SABLE"
+   },
+   {
+    "broadcast_name": "SYN UMBER",
+    "decision": null,
+    "id": "h1000215",
+    "imo": 1000215,
+    "kind": "identity",
+    "listed_name": "SYN UMBER",
+    "name_differs": false,
+    "title": "SYN UMBER, listed under the same name"
+   },
+   {
+    "broadcast_name": "SYN VALE",
+    "decision": null,
+    "id": "h1000227",
+    "imo": 1000227,
+    "kind": "identity",
+    "listed_name": "SYN VALE",
+    "name_differs": false,
+    "title": "SYN VALE, listed under the same name"
+   },
+   {
+    "broadcast_name": "SYN CEDAR",
+    "decision": null,
+    "id": "h1000239",
+    "imo": 1000239,
+    "kind": "identity",
+    "listed_name": "SYN WILLOW",
+    "name_differs": true,
+    "title": "SYN CEDAR, listed as SYN WILLOW"
+   },
+   {
+    "broadcast_name": "SYN CEDAR",
+    "decision": null,
+    "id": "h1000241",
+    "imo": 1000241,
+    "kind": "identity",
+    "listed_name": "SYN XENON",
+    "name_differs": true,
+    "title": "SYN CEDAR, listed as SYN XENON"
+   },
+   {
+    "broadcast_name": "SYN ZEPHYR",
+    "decision": null,
+    "id": "h1000253",
+    "imo": 1000253,
+    "kind": "identity",
+    "listed_name": "SYN YARROW",
+    "name_differs": true,
+    "title": "SYN ZEPHYR, listed as SYN YARROW"
+   }
+  ],
+  "review_mode": "practice"
+ },
+ "/api/leads/h1000100": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN BIRCH"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN ALDER",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened. The feed marks these static reports as synthesized, so their order may not be reliable.",
+   "static_reports": 1,
+   "static_reports_synthesized": true
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "72 positions spanning 101.5 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen. The span includes a break between recording windows when nothing was recorded.",
+   "GPS interference is common in this area, so single positions can be wrong.",
+   "The feed marks these static reports as synthesized, so their order may not be reliable."
+  ],
+  "decision": null,
+  "id": "h1000100",
+  "imo": 1000100,
+  "kind": "identity",
+  "listing": {
+   "flag": "Cameroon",
+   "name": "SYN ALDER",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Products Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated. The feed marks these static reports as synthesized, so their order may not be reliable.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN ALDER"
+      ],
+      [
+       "AIS name",
+       "SYN BIRCH"
+      ],
+      [
+       "IMO, both",
+       "1000100 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Products Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ],
+      [
+       "static reports",
+       "marked synthesized by the feed"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000100 with the AIS name SYN BIRCH. OFAC lists that IMO number under the name SYN ALDER."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Cameroon"
+      ],
+      [
+       "OFAC MMSI",
+       "999100001"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL00"
+      ],
+      [
+       "AIS MMSI",
+       "999000001"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN001"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Cameroon."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "72"
+      ],
+      [
+       "span, first to last fix",
+       "101.5 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 10.1 kn, max 12.0 kn"
+      ],
+      [
+       "status sent",
+       "under way using engine"
+      ]
+     ]
+    },
+    "text": "The feed heard 72 positions from it, 101.5 hours apart from first to last. Its reported speed had a median of 10.1 knots and a maximum of 12.0 knots. It reported its status as under way using engine. Its last position is west of its first."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN BIRCH",
+    "flag": null,
+    "imo": 1000100,
+    "label": "SYN BIRCH (listed as SYN ALDER)",
+    "length_m": 180,
+    "listed": true,
+    "listed_name": "SYN ALDER",
+    "mmsi": 999000001,
+    "mmsi_country": null,
+    "nav_status": "under way using engine",
+    "ship_type": "Products Tanker",
+    "speed_kn_median": 10.1
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-01T14:00:00+00:00",
+  "title": "SYN BIRCH, listed as SYN ALDER"
+ },
+ "/api/leads/h1000112": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN DUNE"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN CORAL",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "77 positions spanning 38.7 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000112",
+  "imo": 1000112,
+  "kind": "identity",
+  "listing": {
+   "flag": "Panama",
+   "name": "SYN CORAL",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN CORAL"
+      ],
+      [
+       "AIS name",
+       "SYN DUNE"
+      ],
+      [
+       "IMO, both",
+       "1000112 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000112 with the AIS name SYN DUNE. OFAC lists that IMO number under the name SYN CORAL."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Panama"
+      ],
+      [
+       "OFAC MMSI",
+       "999100002"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL01"
+      ],
+      [
+       "AIS MMSI",
+       "999000002"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN002"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Panama."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "77"
+      ],
+      [
+       "span, first to last fix",
+       "38.7 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 0.1 kn, max 0.3 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard 77 positions from it, 38.7 hours apart from first to last. Its reported speed had a median of 0.1 knots and a maximum of 0.3 knots. It reported its status as at anchor."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN DUNE",
+    "flag": null,
+    "imo": 1000112,
+    "label": "SYN DUNE (listed as SYN CORAL)",
+    "length_m": 217,
+    "listed": true,
+    "listed_name": "SYN CORAL",
+    "mmsi": 999000002,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 0.1
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-04T08:00:00+00:00",
+  "title": "SYN DUNE, listed as SYN CORAL"
+ },
+ "/api/leads/h1000124": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN FJORD"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN EMBER",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "79 positions spanning 38.8 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000124",
+  "imo": 1000124,
+  "kind": "identity",
+  "listing": {
+   "flag": "Comoros",
+   "name": "SYN EMBER",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN EMBER"
+      ],
+      [
+       "AIS name",
+       "SYN FJORD"
+      ],
+      [
+       "IMO, both",
+       "1000124 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000124 with the AIS name SYN FJORD. OFAC lists that IMO number under the name SYN EMBER."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Comoros"
+      ],
+      [
+       "OFAC MMSI",
+       "999100003"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL02"
+      ],
+      [
+       "AIS MMSI",
+       "999000003"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN003"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Comoros."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "79"
+      ],
+      [
+       "span, first to last fix",
+       "38.8 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 0.2 kn, max 0.3 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard 79 positions from it, 38.8 hours apart from first to last. Its reported speed had a median of 0.2 knots and a maximum of 0.3 knots. It reported its status as at anchor."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN FJORD",
+    "flag": null,
+    "imo": 1000124,
+    "label": "SYN FJORD (listed as SYN EMBER)",
+    "length_m": 254,
+    "listed": true,
+    "listed_name": "SYN EMBER",
+    "mmsi": 999000003,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 0.2
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-04T08:00:00+00:00",
+  "title": "SYN FJORD, listed as SYN EMBER"
+ },
+ "/api/leads/h1000136": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN GARNET"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN GARNET",
+   "name_differs": false,
+   "note": "The AIS name matches the OFAC listing.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "The AIS name matches the OFAC listing. This case rests on the listed IMO number being heard here, not on a name difference.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "78 positions spanning 38.8 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000136",
+  "imo": 1000136,
+  "kind": "identity",
+  "listing": {
+   "flag": "Gambia",
+   "name": "SYN GARNET",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Products Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN GARNET"
+      ],
+      [
+       "AIS name",
+       "SYN GARNET"
+      ],
+      [
+       "IMO, both",
+       "1000136 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Products Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000136 with the AIS name SYN GARNET. OFAC lists that IMO number under the same name."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Gambia"
+      ],
+      [
+       "OFAC MMSI",
+       "999100004"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL03"
+      ],
+      [
+       "AIS MMSI",
+       "999000004"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN004"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Gambia."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "78"
+      ],
+      [
+       "span, first to last fix",
+       "38.8 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 0.1 kn, max 0.3 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard 78 positions from it, 38.8 hours apart from first to last. Its reported speed had a median of 0.1 knots and a maximum of 0.3 knots. It reported its status as at anchor."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "The AIS name matches the OFAC listing. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN GARNET",
+    "flag": null,
+    "imo": 1000136,
+    "label": "SYN GARNET (listed as SYN GARNET)",
+    "length_m": 291,
+    "listed": true,
+    "listed_name": "SYN GARNET",
+    "mmsi": 999000004,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Products Tanker",
+    "speed_kn_median": 0.1
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-04T08:00:00+00:00",
+  "title": "SYN GARNET, listed under the same name"
+ },
+ "/api/leads/h1000148": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN ISLE"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN HARBOR",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened. The feed marks these static reports as synthesized, so their order may not be reliable.",
+   "static_reports": 1,
+   "static_reports_synthesized": true
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "79 positions spanning 38.9 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong.",
+   "The feed marks these static reports as synthesized, so their order may not be reliable."
+  ],
+  "decision": null,
+  "id": "h1000148",
+  "imo": 1000148,
+  "kind": "identity",
+  "listing": {
+   "flag": "Cameroon",
+   "name": "SYN HARBOR",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated. The feed marks these static reports as synthesized, so their order may not be reliable.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN HARBOR"
+      ],
+      [
+       "AIS name",
+       "SYN ISLE"
+      ],
+      [
+       "IMO, both",
+       "1000148 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ],
+      [
+       "static reports",
+       "marked synthesized by the feed"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000148 with the AIS name SYN ISLE. OFAC lists that IMO number under the name SYN HARBOR."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Cameroon"
+      ],
+      [
+       "OFAC MMSI",
+       "999100005"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL04"
+      ],
+      [
+       "AIS MMSI",
+       "999000005"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN005"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Cameroon."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "79"
+      ],
+      [
+       "span, first to last fix",
+       "38.9 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 0.1 kn, max 0.3 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard 79 positions from it, 38.9 hours apart from first to last. Its reported speed had a median of 0.1 knots and a maximum of 0.3 knots. It reported its status as at anchor."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN ISLE",
+    "flag": null,
+    "imo": 1000148,
+    "label": "SYN ISLE (listed as SYN HARBOR)",
+    "length_m": 328,
+    "listed": true,
+    "listed_name": "SYN HARBOR",
+    "mmsi": 999000005,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 0.1
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-04T08:00:00+00:00",
+  "title": "SYN ISLE, listed as SYN HARBOR"
+ },
+ "/api/leads/h1000150": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN KESTREL"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN JUNIPER",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "79 positions spanning 38.9 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000150",
+  "imo": 1000150,
+  "kind": "identity",
+  "listing": {
+   "flag": "Panama",
+   "name": "SYN JUNIPER",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN JUNIPER"
+      ],
+      [
+       "AIS name",
+       "SYN KESTREL"
+      ],
+      [
+       "IMO, both",
+       "1000150 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000150 with the AIS name SYN KESTREL. OFAC lists that IMO number under the name SYN JUNIPER."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Panama"
+      ],
+      [
+       "OFAC MMSI",
+       "999100006"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL05"
+      ],
+      [
+       "AIS MMSI",
+       "999000006"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN006"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Panama."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "79"
+      ],
+      [
+       "span, first to last fix",
+       "38.9 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 0.2 kn, max 0.3 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard 79 positions from it, 38.9 hours apart from first to last. Its reported speed had a median of 0.2 knots and a maximum of 0.3 knots. It reported its status as at anchor."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN KESTREL",
+    "flag": null,
+    "imo": 1000150,
+    "label": "SYN KESTREL (listed as SYN JUNIPER)",
+    "length_m": 205,
+    "listed": true,
+    "listed_name": "SYN JUNIPER",
+    "mmsi": 999000006,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 0.2
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-04T08:00:00+00:00",
+  "title": "SYN KESTREL, listed as SYN JUNIPER"
+ },
+ "/api/leads/h1000162": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN LAGOON"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN LAGOON",
+   "name_differs": false,
+   "note": "The AIS name matches the OFAC listing.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "The AIS name matches the OFAC listing. This case rests on the listed IMO number being heard here, not on a name difference.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "79 positions spanning 39.0 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000162",
+  "imo": 1000162,
+  "kind": "identity",
+  "listing": {
+   "flag": "Comoros",
+   "name": "SYN LAGOON",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Products Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN LAGOON"
+      ],
+      [
+       "AIS name",
+       "SYN LAGOON"
+      ],
+      [
+       "IMO, both",
+       "1000162 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Products Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000162 with the AIS name SYN LAGOON. OFAC lists that IMO number under the same name."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Comoros"
+      ],
+      [
+       "OFAC MMSI",
+       "999100007"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL06"
+      ],
+      [
+       "AIS MMSI",
+       "999000007"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN007"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Comoros."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "79"
+      ],
+      [
+       "span, first to last fix",
+       "39.0 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 0.1 kn, max 0.3 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard 79 positions from it, 39.0 hours apart from first to last. Its reported speed had a median of 0.1 knots and a maximum of 0.3 knots. It reported its status as at anchor."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "The AIS name matches the OFAC listing. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN LAGOON",
+    "flag": null,
+    "imo": 1000162,
+    "label": "SYN LAGOON (listed as SYN LAGOON)",
+    "length_m": 242,
+    "listed": true,
+    "listed_name": "SYN LAGOON",
+    "mmsi": 999000007,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Products Tanker",
+    "speed_kn_median": 0.1
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-04T08:00:00+00:00",
+  "title": "SYN LAGOON, listed under the same name"
+ },
+ "/api/leads/h1000174": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN NORTHWIND"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN MERIDIAN",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "78 positions spanning 39.0 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000174",
+  "imo": 1000174,
+  "kind": "identity",
+  "listing": {
+   "flag": "Gambia",
+   "name": "SYN MERIDIAN",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN MERIDIAN"
+      ],
+      [
+       "AIS name",
+       "SYN NORTHWIND"
+      ],
+      [
+       "IMO, both",
+       "1000174 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000174 with the AIS name SYN NORTHWIND. OFAC lists that IMO number under the name SYN MERIDIAN."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Gambia"
+      ],
+      [
+       "OFAC MMSI",
+       "999100008"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL07"
+      ],
+      [
+       "AIS MMSI",
+       "999000008"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN008"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Gambia."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "78"
+      ],
+      [
+       "span, first to last fix",
+       "39.0 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 0.1 kn, max 0.3 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard 78 positions from it, 39.0 hours apart from first to last. Its reported speed had a median of 0.1 knots and a maximum of 0.3 knots. It reported its status as at anchor."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN NORTHWIND",
+    "flag": null,
+    "imo": 1000174,
+    "label": "SYN NORTHWIND (listed as SYN MERIDIAN)",
+    "length_m": 279,
+    "listed": true,
+    "listed_name": "SYN MERIDIAN",
+    "mmsi": 999000008,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 0.1
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-04T08:00:00+00:00",
+  "title": "SYN NORTHWIND, listed as SYN MERIDIAN"
+ },
+ "/api/leads/h1000186": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN PELICAN"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN OPAL",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened. The feed marks these static reports as synthesized, so their order may not be reliable.",
+   "static_reports": 1,
+   "static_reports_synthesized": true
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "The feed heard one position from this ship. The two recording windows total 94.4 hours.",
+   "GPS interference is common in this area, so single positions can be wrong.",
+   "The feed marks these static reports as synthesized, so their order may not be reliable."
+  ],
+  "decision": null,
+  "id": "h1000186",
+  "imo": 1000186,
+  "kind": "identity",
+  "listing": {
+   "flag": "Cameroon",
+   "name": "SYN OPAL",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated. The feed marks these static reports as synthesized, so their order may not be reliable.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN OPAL"
+      ],
+      [
+       "AIS name",
+       "SYN PELICAN"
+      ],
+      [
+       "IMO, both",
+       "1000186 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ],
+      [
+       "static reports",
+       "marked synthesized by the feed"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000186 with the AIS name SYN PELICAN. OFAC lists that IMO number under the name SYN OPAL."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Cameroon"
+      ],
+      [
+       "OFAC MMSI",
+       "999100009"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL08"
+      ],
+      [
+       "AIS MMSI",
+       "999000009"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN009"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Cameroon."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "1"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 0.2 kn, max 0.2 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard one position from it. Its reported speed had a median of 0.2 knots. It reported its status as at anchor."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN PELICAN",
+    "flag": null,
+    "imo": 1000186,
+    "label": "SYN PELICAN (listed as SYN OPAL)",
+    "length_m": 316,
+    "listed": true,
+    "listed_name": "SYN OPAL",
+    "mmsi": 999000009,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 0.2
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-02T02:00:00+00:00",
+  "title": "SYN PELICAN, listed as SYN OPAL"
+ },
+ "/api/leads/h1000198": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN RAVEN"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN QUARTZ",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "75 positions spanning 42.8 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000198",
+  "imo": 1000198,
+  "kind": "identity",
+  "listing": {
+   "flag": "Panama",
+   "name": "SYN QUARTZ",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Products Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN QUARTZ"
+      ],
+      [
+       "AIS name",
+       "SYN RAVEN"
+      ],
+      [
+       "IMO, both",
+       "1000198 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Products Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000198 with the AIS name SYN RAVEN. OFAC lists that IMO number under the name SYN QUARTZ."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Panama"
+      ],
+      [
+       "OFAC MMSI",
+       "999100010"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL09"
+      ],
+      [
+       "AIS MMSI",
+       "999000010"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN010"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Panama."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "75"
+      ],
+      [
+       "span, first to last fix",
+       "42.8 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 8.4 kn, max 9.5 kn"
+      ],
+      [
+       "status sent",
+       "at anchor"
+      ]
+     ]
+    },
+    "text": "The feed heard 75 positions from it, 42.8 hours apart from first to last. Its reported speed had a median of 8.4 knots and a maximum of 9.5 knots. It reported its status as at anchor. The reported status and speed disagree, so neither shows that it stayed in one place."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN RAVEN",
+    "flag": null,
+    "imo": 1000198,
+    "label": "SYN RAVEN (listed as SYN QUARTZ)",
+    "length_m": 193,
+    "listed": true,
+    "listed_name": "SYN QUARTZ",
+    "mmsi": 999000010,
+    "mmsi_country": null,
+    "nav_status": "at anchor",
+    "ship_type": "Products Tanker",
+    "speed_kn_median": 8.4
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-01T08:00:00+00:00",
+  "title": "SYN RAVEN, listed as SYN QUARTZ"
+ },
+ "/api/leads/h1000203": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN TIDEWATER EXPLORER"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN SABLE",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "60 positions spanning 29.8 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000203",
+  "imo": 1000203,
+  "kind": "identity",
+  "listing": {
+   "flag": "Comoros",
+   "name": "SYN SABLE",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN SABLE"
+      ],
+      [
+       "AIS name",
+       "SYN TIDEWATER EXPLORER"
+      ],
+      [
+       "IMO, both",
+       "1000203 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000203 with the AIS name SYN TIDEWATER EXPLORER. OFAC lists that IMO number under the name SYN SABLE."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Comoros"
+      ],
+      [
+       "OFAC MMSI",
+       "999100011"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL10"
+      ],
+      [
+       "AIS MMSI",
+       "999000011"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN011"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Comoros."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "60"
+      ],
+      [
+       "span, first to last fix",
+       "29.8 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 10.5 kn, max 64.0 kn"
+      ],
+      [
+       "status sent",
+       "under way using engine"
+      ]
+     ]
+    },
+    "text": "The feed heard 60 positions from it, 29.8 hours apart from first to last. Its reported speed had a median of 10.5 knots and a maximum of 64.0 knots. It reported its status as under way using engine. Its last position is east of its first. The maximum of 64.0 knots is implausible for a tanker and is likely a bad reading."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN TIDEWATER EXPLORER",
+    "flag": null,
+    "imo": 1000203,
+    "label": "SYN TIDEWATER EXPLORER (listed as SYN SABLE)",
+    "length_m": 230,
+    "listed": true,
+    "listed_name": "SYN SABLE",
+    "mmsi": 999000011,
+    "mmsi_country": null,
+    "nav_status": "under way using engine",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 10.5
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-03T22:00:00+00:00",
+  "title": "SYN TIDEWATER EXPLORER, listed as SYN SABLE"
+ },
+ "/api/leads/h1000215": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN UMBER"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN UMBER",
+   "name_differs": false,
+   "note": "The AIS name matches the OFAC listing.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "The AIS name matches the OFAC listing. This case rests on the listed IMO number being heard here, not on a name difference.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "41 positions spanning 19.5 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000215",
+  "imo": 1000215,
+  "kind": "identity",
+  "listing": {
+   "flag": "Gambia",
+   "name": "SYN UMBER",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN UMBER"
+      ],
+      [
+       "AIS name",
+       "SYN UMBER"
+      ],
+      [
+       "IMO, both",
+       "1000215 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000215 with the AIS name SYN UMBER. OFAC lists that IMO number under the same name."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Gambia"
+      ],
+      [
+       "OFAC MMSI",
+       "999100012"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL11"
+      ],
+      [
+       "AIS MMSI",
+       "999000012"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN012"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Gambia."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "41"
+      ],
+      [
+       "span, first to last fix",
+       "19.5 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 12.0 kn, max 12.0 kn"
+      ],
+      [
+       "status sent",
+       "under way using engine"
+      ]
+     ]
+    },
+    "text": "The feed heard 41 positions from it, 19.5 hours apart from first to last. Its reported speed had a median of 12.0 knots and a maximum of 12.0 knots. It reported its status as under way using engine. Its last position is east of its first."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "The AIS name matches the OFAC listing. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN UMBER",
+    "flag": null,
+    "imo": 1000215,
+    "label": "SYN UMBER (listed as SYN UMBER)",
+    "length_m": 267,
+    "listed": true,
+    "listed_name": "SYN UMBER",
+    "mmsi": 999000012,
+    "mmsi_country": null,
+    "nav_status": "under way using engine",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 12.0
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-01T17:00:00+00:00",
+  "title": "SYN UMBER, listed under the same name"
+ },
+ "/api/leads/h1000227": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN VALE"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN VALE",
+   "name_differs": false,
+   "note": "The AIS name matches the OFAC listing. The feed marks these static reports as synthesized, so their order may not be reliable.",
+   "static_reports": 1,
+   "static_reports_synthesized": true
+  },
+  "contrary": [
+   "The AIS name matches the OFAC listing. This case rests on the listed IMO number being heard here, not on a name difference.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "40 positions spanning 19.8 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong.",
+   "The feed marks these static reports as synthesized, so their order may not be reliable."
+  ],
+  "decision": null,
+  "id": "h1000227",
+  "imo": 1000227,
+  "kind": "identity",
+  "listing": {
+   "flag": "Cameroon",
+   "name": "SYN VALE",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Products Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated. The feed marks these static reports as synthesized, so their order may not be reliable.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN VALE"
+      ],
+      [
+       "AIS name",
+       "SYN VALE"
+      ],
+      [
+       "IMO, both",
+       "1000227 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Products Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ],
+      [
+       "static reports",
+       "marked synthesized by the feed"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000227 with the AIS name SYN VALE. OFAC lists that IMO number under the same name."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Cameroon"
+      ],
+      [
+       "OFAC MMSI",
+       "999100013"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL12"
+      ],
+      [
+       "AIS MMSI",
+       "999000013"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN013"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Cameroon."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "40"
+      ],
+      [
+       "span, first to last fix",
+       "19.8 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 12.0 kn, max 12.0 kn"
+      ],
+      [
+       "status sent",
+       "under way using engine"
+      ]
+     ]
+    },
+    "text": "The feed heard 40 positions from it, 19.8 hours apart from first to last. Its reported speed had a median of 12.0 knots and a maximum of 12.0 knots. It reported its status as under way using engine. Its last position is east of its first."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "The AIS name matches the OFAC listing. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN VALE",
+    "flag": null,
+    "imo": 1000227,
+    "label": "SYN VALE (listed as SYN VALE)",
+    "length_m": 304,
+    "listed": true,
+    "listed_name": "SYN VALE",
+    "mmsi": 999000013,
+    "mmsi_country": null,
+    "nav_status": "under way using engine",
+    "ship_type": "Products Tanker",
+    "speed_kn_median": 12.0
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-01T18:00:00+00:00",
+  "title": "SYN VALE, listed under the same name"
+ },
+ "/api/leads/h1000239": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN CEDAR"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN WILLOW",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "41 positions spanning 19.8 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000239",
+  "imo": 1000239,
+  "kind": "identity",
+  "listing": {
+   "flag": "Panama",
+   "name": "SYN WILLOW",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN WILLOW"
+      ],
+      [
+       "AIS name",
+       "SYN CEDAR"
+      ],
+      [
+       "IMO, both",
+       "1000239 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000239 with the AIS name SYN CEDAR. OFAC lists that IMO number under the name SYN WILLOW."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Panama"
+      ],
+      [
+       "OFAC MMSI",
+       "999100014"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL13"
+      ],
+      [
+       "AIS MMSI",
+       "999000014"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN014"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Panama."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "41"
+      ],
+      [
+       "span, first to last fix",
+       "19.8 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 12.0 kn, max 12.0 kn"
+      ],
+      [
+       "status sent",
+       "under way using engine"
+      ]
+     ]
+    },
+    "text": "The feed heard 41 positions from it, 19.8 hours apart from first to last. Its reported speed had a median of 12.0 knots and a maximum of 12.0 knots. It reported its status as under way using engine. Its last position is east of its first."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN CEDAR",
+    "flag": null,
+    "imo": 1000239,
+    "label": "SYN CEDAR (listed as SYN WILLOW)",
+    "length_m": 181,
+    "listed": true,
+    "listed_name": "SYN WILLOW",
+    "mmsi": 999000014,
+    "mmsi_country": null,
+    "nav_status": "under way using engine",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 12.0
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-01T19:00:00+00:00",
+  "title": "SYN CEDAR, listed as SYN WILLOW"
+ },
+ "/api/leads/h1000241": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN CEDAR"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN XENON",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened.",
+   "static_reports": 1,
+   "static_reports_synthesized": false
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "41 positions spanning 19.6 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong."
+  ],
+  "decision": null,
+  "id": "h1000241",
+  "imo": 1000241,
+  "kind": "identity",
+  "listing": {
+   "flag": "Comoros",
+   "name": "SYN XENON",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Crude Oil Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN XENON"
+      ],
+      [
+       "AIS name",
+       "SYN CEDAR"
+      ],
+      [
+       "IMO, both",
+       "1000241 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Crude Oil Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000241 with the AIS name SYN CEDAR. OFAC lists that IMO number under the name SYN XENON."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Comoros"
+      ],
+      [
+       "OFAC MMSI",
+       "999100015"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL14"
+      ],
+      [
+       "AIS MMSI",
+       "999000015"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN015"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Comoros."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "41"
+      ],
+      [
+       "span, first to last fix",
+       "19.6 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 12.0 kn, max 12.0 kn"
+      ],
+      [
+       "status sent",
+       "under way using engine"
+      ]
+     ]
+    },
+    "text": "The feed heard 41 positions from it, 19.6 hours apart from first to last. Its reported speed had a median of 12.0 knots and a maximum of 12.0 knots. It reported its status as under way using engine. Its last position is east of its first."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN CEDAR",
+    "flag": null,
+    "imo": 1000241,
+    "label": "SYN CEDAR (listed as SYN XENON)",
+    "length_m": 218,
+    "listed": true,
+    "listed_name": "SYN XENON",
+    "mmsi": 999000015,
+    "mmsi_country": null,
+    "nav_status": "under way using engine",
+    "ship_type": "Crude Oil Tanker",
+    "speed_kn_median": 12.0
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-01T20:00:00+00:00",
+  "title": "SYN CEDAR, listed as SYN XENON"
+ },
+ "/api/leads/h1000253": {
+  "author": "template",
+  "checker_cuts": [],
+  "comparison": {
+   "ais_names": [
+    "SYN ZEPHYR"
+   ],
+   "listed_aka": [],
+   "listed_name": "SYN YARROW",
+   "name_differs": true,
+   "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened. The feed marks these static reports as synthesized, so their order may not be reliable.",
+   "static_reports": 2,
+   "static_reports_synthesized": true
+  },
+  "contrary": [
+   "Ships are renamed and reflagged when they are sold. An AIS name that differs from the OFAC listing is not a violation by itself, and does not show when any change happened.",
+   "Name, call sign, destination and draught are typed in by the crew. Nothing here checks them.",
+   "No registry was checked, so the flag is unconfirmed.",
+   "Nothing here shows cargo, where the ship loaded, who owns it now or who it met.",
+   "41 positions spanning 19.9 hours from first to last fix. The two recording windows total 94.4 hours. Between fixes the ship is not seen.",
+   "GPS interference is common in this area, so single positions can be wrong.",
+   "The feed marks these static reports as synthesized, so their order may not be reliable."
+  ],
+  "decision": null,
+  "id": "h1000253",
+  "imo": 1000253,
+  "kind": "identity",
+  "listing": {
+   "flag": "Gambia",
+   "name": "SYN YARROW",
+   "program": "SYNTHETIC-TEST",
+   "retrieved_at": "2026-12-06",
+   "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+   "vessel_type": "Products Tanker"
+  },
+  "record": false,
+  "review_mode": "practice",
+  "review_note": "Practice review: choices stay in this browser tab and are not sent to anyone.",
+  "sentences": [
+   {
+    "id": "s1",
+    "source": {
+     "detail": "IMO numbers stay with the hull for life; names do not. The names are compared, not dated. The feed marks these static reports as synthesized, so their order may not be reliable.",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC listing",
+       "SYN YARROW"
+      ],
+      [
+       "AIS name",
+       "SYN ZEPHYR"
+      ],
+      [
+       "IMO, both",
+       "1000253 (check digit valid)"
+      ],
+      [
+       "OFAC vessel type",
+       "Products Tanker"
+      ],
+      [
+       "OFAC program",
+       "SYNTHETIC-TEST"
+      ],
+      [
+       "OFAC source",
+       "https://example.invalid/SYNTHETIC-OFAC-LIST"
+      ],
+      [
+       "list read",
+       "2026-12-06"
+      ],
+      [
+       "static reports",
+       "marked synthesized by the feed"
+      ]
+     ]
+    },
+    "text": "A ship sent IMO number 1000253 with the AIS name SYN ZEPHYR. OFAC lists that IMO number under the name SYN YARROW."
+   },
+   {
+    "id": "s2",
+    "source": {
+     "detail": "the codes are typed into the transmitter; no registry was checked",
+     "kind": "match",
+     "label": "OFAC list and AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "OFAC flag",
+       "Gambia"
+      ],
+      [
+       "OFAC MMSI",
+       "999100016"
+      ],
+      [
+       "OFAC call sign",
+       "SYNL15"
+      ],
+      [
+       "AIS MMSI",
+       "999000016"
+      ],
+      [
+       "MMSI country code",
+       "not in our table"
+      ],
+      [
+       "AIS call sign",
+       "SYN016"
+      ]
+     ]
+    },
+    "text": "Its MMSI country code points to a country not in our table. OFAC's entry lists the flag as Gambia."
+   },
+   {
+    "id": "s3",
+    "source": {
+     "detail": "positions as broadcast; gaps are shown dotted, never filled in. The two recording windows total 94.4 hours.",
+     "kind": "track",
+     "label": "AIS points",
+     "layer": "open",
+     "rows": [
+      [
+       "positions",
+       "41"
+      ],
+      [
+       "span, first to last fix",
+       "19.9 h"
+      ],
+      [
+       "recording windows",
+       "94.4 h total across 2 windows"
+      ],
+      [
+       "speed",
+       "median 12.0 kn, max 12.0 kn"
+      ],
+      [
+       "status sent",
+       "under way using engine"
+      ]
+     ]
+    },
+    "text": "The feed heard 41 positions from it, 19.9 hours apart from first to last. Its reported speed had a median of 12.0 knots and a maximum of 12.0 knots. It reported its status as under way using engine. Its last position is east of its first."
+   },
+   {
+    "id": "s4",
+    "source": {
+     "detail": "self-reported, not measured. The feed marks these static reports as synthesized, so their order may not be reliable.",
+     "kind": "static",
+     "label": "AIS static report",
+     "layer": "open",
+     "rows": [
+      [
+       "report 1",
+       "FUJAIRAH, 11.0 m"
+      ],
+      [
+       "report 2",
+       "SOHAR, 14.5 m"
+      ]
+     ]
+    },
+    "text": "Its static reports disagree: destination FUJAIRAH and SOHAR, draught 11.0 m and 14.5 m. These are typed in by the crew."
+   },
+   {
+    "id": "s5",
+    "source": {
+     "detail": "what the evidence does not show",
+     "kind": "note",
+     "label": "Limits",
+     "layer": "open"
+    },
+    "text": "An AIS name that differs from the OFAC listing is not a violation by itself. Nothing here shows cargo, ownership, where it loaded or who it met."
+   }
+  ],
+  "ships": {
+   "A": {
+    "broadcast_name": "SYN ZEPHYR",
+    "flag": null,
+    "imo": 1000253,
+    "label": "SYN ZEPHYR (listed as SYN YARROW)",
+    "length_m": 255,
+    "listed": true,
+    "listed_name": "SYN YARROW",
+    "mmsi": 999000016,
+    "mmsi_country": null,
+    "nav_status": "under way using engine",
+    "ship_type": "Products Tanker",
+    "speed_kn_median": 12.0
+   }
+  },
+  "synthetic": true,
+  "t0": "2026-12-01T21:00:00+00:00",
+  "title": "SYN ZEPHYR, listed as SYN YARROW"
+ },
+ "/api/opening?area=hormuz": {
+  "area": "hormuz",
+  "case_id": "h1000100",
+  "cluster": {
+   "center": [
+    55.2567,
+    25.4498
+   ],
+   "day": "2026-12-05",
+   "label": "At anchor off Sharjah, UAE",
+   "members": [
+    {
+     "broadcast_name": "SYN DUNE",
+     "case_id": "h1000112",
+     "destinations": [
+      "FUJAIRAH"
+     ],
+     "imo": 1000112,
+     "lat": 25.39025,
+     "listed_name": "SYN CORAL",
+     "lon": 55.25047,
+     "name_differs": true,
+     "nav_status": [
+      "at anchor"
+     ],
+     "t": "2026-12-05T22:43:00+00:00"
+    },
+    {
+     "broadcast_name": "SYN FJORD",
+     "case_id": "h1000124",
+     "destinations": [
+      "FUJAIRAH"
+     ],
+     "imo": 1000124,
+     "lat": 25.41053,
+     "listed_name": "SYN EMBER",
+     "lon": 55.29908,
+     "name_differs": true,
+     "nav_status": [
+      "at anchor"
+     ],
+     "t": "2026-12-05T22:46:00+00:00"
+    },
+    {
+     "broadcast_name": "SYN GARNET",
+     "case_id": "h1000136",
+     "destinations": [
+      "FUJAIRAH"
+     ],
+     "imo": 1000136,
+     "lat": 25.42971,
+     "listed_name": "SYN GARNET",
+     "lon": 55.22421,
+     "name_differs": false,
+     "nav_status": [
+      "at anchor"
+     ],
+     "t": "2026-12-05T22:49:00+00:00"
+    },
+    {
+     "broadcast_name": "SYN ISLE",
+     "case_id": "h1000148",
+     "destinations": [
+      "FUJAIRAH"
+     ],
+     "imo": 1000148,
+     "lat": 25.44971,
+     "listed_name": "SYN HARBOR",
+     "lon": 55.27411,
+     "name_differs": true,
+     "nav_status": [
+      "at anchor"
+     ],
+     "t": "2026-12-05T22:52:00+00:00"
+    },
+    {
+     "broadcast_name": "SYN KESTREL",
+     "case_id": "h1000150",
+     "destinations": [
+      "FUJAIRAH"
+     ],
+     "imo": 1000150,
+     "lat": 25.46947,
+     "listed_name": "SYN JUNIPER",
+     "lon": 55.20016,
+     "name_differs": true,
+     "nav_status": [
+      "at anchor"
+     ],
+     "t": "2026-12-05T22:55:00+00:00"
+    },
+    {
+     "broadcast_name": "SYN LAGOON",
+     "case_id": "h1000162",
+     "destinations": [
+      "FUJAIRAH"
+     ],
+     "imo": 1000162,
+     "lat": 25.48925,
+     "listed_name": "SYN LAGOON",
+     "lon": 55.24926,
+     "name_differs": false,
+     "nav_status": [
+      "at anchor"
+     ],
+     "t": "2026-12-05T22:58:00+00:00"
+    },
+    {
+     "broadcast_name": "SYN NORTHWIND",
+     "case_id": "h1000174",
+     "destinations": [
+      "FUJAIRAH"
+     ],
+     "imo": 1000174,
+     "lat": 25.5097,
+     "listed_name": "SYN MERIDIAN",
+     "lon": 55.29983,
+     "name_differs": true,
+     "nav_status": [
+      "at anchor"
+     ],
+     "t": "2026-12-05T23:01:00+00:00"
+    }
+   ],
+   "note": "Positions and anchor status are broadcast by the ships. Being anchored near each other does not show they met or moved cargo. Their last reports that day were up to 18 minutes apart, so this is not a single snapshot.",
+   "report_spread_min": 18,
+   "ships": 7,
+   "span_km": 14.2
+  },
+  "coverage_edge_lon": null,
+  "fleet": [
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN BIRCH",
+    "case_id": "h1000100",
+    "focus": true,
+    "imo": 1000100,
+    "in_cluster": false,
+    "lat": 26.108,
+    "listed_name": "SYN ALDER",
+    "lon": 55.961,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN DUNE",
+    "case_id": "h1000112",
+    "focus": false,
+    "imo": 1000112,
+    "in_cluster": true,
+    "lat": 25.39025,
+    "listed_name": "SYN CORAL",
+    "lon": 55.25047,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN FJORD",
+    "case_id": "h1000124",
+    "focus": false,
+    "imo": 1000124,
+    "in_cluster": true,
+    "lat": 25.41053,
+    "listed_name": "SYN EMBER",
+    "lon": 55.29908,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN GARNET",
+    "case_id": "h1000136",
+    "focus": false,
+    "imo": 1000136,
+    "in_cluster": true,
+    "lat": 25.42971,
+    "listed_name": "SYN GARNET",
+    "lon": 55.22421,
+    "name_differs": false
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN ISLE",
+    "case_id": "h1000148",
+    "focus": false,
+    "imo": 1000148,
+    "in_cluster": true,
+    "lat": 25.44971,
+    "listed_name": "SYN HARBOR",
+    "lon": 55.27411,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN KESTREL",
+    "case_id": "h1000150",
+    "focus": false,
+    "imo": 1000150,
+    "in_cluster": true,
+    "lat": 25.46947,
+    "listed_name": "SYN JUNIPER",
+    "lon": 55.20016,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN LAGOON",
+    "case_id": "h1000162",
+    "focus": false,
+    "imo": 1000162,
+    "in_cluster": true,
+    "lat": 25.48925,
+    "listed_name": "SYN LAGOON",
+    "lon": 55.24926,
+    "name_differs": false
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN NORTHWIND",
+    "case_id": "h1000174",
+    "focus": false,
+    "imo": 1000174,
+    "in_cluster": true,
+    "lat": 25.5097,
+    "listed_name": "SYN MERIDIAN",
+    "lon": 55.29983,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN PELICAN",
+    "case_id": "h1000186",
+    "focus": false,
+    "imo": 1000186,
+    "in_cluster": false,
+    "lat": 26.55,
+    "listed_name": "SYN OPAL",
+    "lon": 56.25,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN RAVEN",
+    "case_id": "h1000198",
+    "focus": false,
+    "imo": 1000198,
+    "in_cluster": false,
+    "lat": 26.296,
+    "listed_name": "SYN QUARTZ",
+    "lon": 56.863,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN TIDEWATER EXPLORER",
+    "case_id": "h1000203",
+    "focus": false,
+    "imo": 1000203,
+    "in_cluster": false,
+    "lat": 26.077,
+    "listed_name": "SYN SABLE",
+    "lon": 57.554,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN UMBER",
+    "case_id": "h1000215",
+    "focus": false,
+    "imo": 1000215,
+    "in_cluster": false,
+    "lat": 26.84,
+    "listed_name": "SYN UMBER",
+    "lon": 57.0,
+    "name_differs": false
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN VALE",
+    "case_id": "h1000227",
+    "focus": false,
+    "imo": 1000227,
+    "in_cluster": false,
+    "lat": 26.478,
+    "listed_name": "SYN VALE",
+    "lon": 56.39,
+    "name_differs": false
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN CEDAR",
+    "case_id": "h1000239",
+    "focus": false,
+    "imo": 1000239,
+    "in_cluster": false,
+    "lat": 26.6,
+    "listed_name": "SYN WILLOW",
+    "lon": 56.7,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN CEDAR",
+    "case_id": "h1000241",
+    "focus": false,
+    "imo": 1000241,
+    "in_cluster": false,
+    "lat": 26.72,
+    "listed_name": "SYN XENON",
+    "lon": 57.0,
+    "name_differs": true
+   },
+   {
+    "broadcast_flag": null,
+    "broadcast_flag_landlocked": false,
+    "broadcast_name": "SYN ZEPHYR",
+    "case_id": "h1000253",
+    "focus": false,
+    "imo": 1000253,
+    "in_cluster": false,
+    "lat": 26.84,
+    "listed_name": "SYN YARROW",
+    "lon": 56.4,
+    "name_differs": true
+   }
+  ],
+  "identity": {
+   "broadcast_flag": null,
+   "broadcast_name": "SYN BIRCH",
+   "comparison": {
+    "ais_names": [
+     "SYN BIRCH"
+    ],
+    "listed_aka": [],
+    "listed_name": "SYN ALDER",
+    "name_differs": true,
+    "note": "The OFAC listing and the AIS name differ. This does not show when, or in what order, any name change happened. The feed marks these static reports as synthesized, so their order may not be reliable.",
+    "static_reports": 1,
+    "static_reports_synthesized": true
+   },
+   "imo": 1000100,
+   "listed_flag": "Cameroon",
+   "listed_name": "SYN ALDER",
+   "mmsi": 999000001,
+   "mmsi_country": null,
+   "name_differs": true,
+   "ofac": {
+    "designated": null,
+    "linked_to": "SYNTHETIC HOLDING CO",
+    "program": "SYNTHETIC-TEST",
+    "retrieved_at": "2026-12-06",
+    "source": "https://example.invalid/SYNTHETIC-OFAC-LIST",
+    "vessel_type": "Products Tanker"
+   }
+  },
+  "label": "Heard west of the Strait of Hormuz",
+  "positions": "approved",
+  "review_mode": "practice",
+  "silence_s": null,
+  "stats": {
+   "fixes": 72,
+   "heard_hours": 101.5,
+   "hours": 94.4,
+   "listed_heard": 16,
+   "listed_landlocked_flag": 0,
+   "listed_name_differs": 12,
+   "recording_hours": 94.4,
+   "recording_runs": [
+    {
+     "from": "2026-12-01",
+     "hours": 45.0,
+     "to": "2026-12-03"
+    },
+    {
+     "from": "2026-12-03",
+     "hours": 49.4,
+     "to": "2026-12-05"
+    }
+   ],
+   "recordings": 2,
+   "ships_heard": 35,
+   "span_crosses_break": true,
+   "span_hours": 101.5,
+   "speed_kn": 10.1
+  },
+  "synthetic": true,
+  "t0": "2026-12-01T14:00:00+00:00",
+  "track": {
+   "gaps": [
+    [
+     0,
+     3904
+    ],
+    [
+     3904,
+     7517
+    ],
+    [
+     7517,
+     11971
+    ],
+    [
+     11971,
+     15452
+    ],
+    [
+     15452,
+     19713
+    ],
+    [
+     19713,
+     23687
+    ],
+    [
+     23687,
+     27144
+    ],
+    [
+     27144,
+     31357
+    ],
+    [
+     31357,
+     34780
+    ],
+    [
+     34780,
+     38868
+    ],
+    [
+     38868,
+     42346
+    ],
+    [
+     42346,
+     45858
+    ],
+    [
+     45858,
+     49931
+    ],
+    [
+     49931,
+     54680
+    ],
+    [
+     54680,
+     58248
+    ],
+    [
+     58248,
+     61983
+    ],
+    [
+     61983,
+     66397
+    ],
+    [
+     66397,
+     71350
+    ],
+    [
+     71350,
+     75679
+    ],
+    [
+     75679,
+     79706
+    ],
+    [
+     79706,
+     84706
+    ],
+    [
+     84706,
+     88144
+    ],
+    [
+     88144,
+     92946
+    ],
+    [
+     92946,
+     96793
+    ],
+    [
+     96793,
+     100395
+    ],
+    [
+     100395,
+     103953
+    ],
+    [
+     103953,
+     107831
+    ],
+    [
+     107831,
+     112562
+    ],
+    [
+     112562,
+     116226
+    ],
+    [
+     116226,
+     120563
+    ],
+    [
+     120563,
+     124996
+    ],
+    [
+     124996,
+     128982
+    ],
+    [
+     128982,
+     205200
+    ],
+    [
+     205200,
+     208665
+    ],
+    [
+     208665,
+     212125
+    ],
+    [
+     212125,
+     215831
+    ],
+    [
+     215831,
+     220334
+    ],
+    [
+     220334,
+     224413
+    ],
+    [
+     224413,
+     228300
+    ],
+    [
+     228300,
+     232644
+    ],
+    [
+     232644,
+     236765
+    ],
+    [
+     236765,
+     240629
+    ],
+    [
+     240629,
+     245324
+    ],
+    [
+     245324,
+     249858
+    ],
+    [
+     249858,
+     253628
+    ],
+    [
+     253628,
+     257953
+    ],
+    [
+     257953,
+     262195
+    ],
+    [
+     262195,
+     267026
+    ],
+    [
+     267026,
+     271611
+    ],
+    [
+     271611,
+     275455
+    ],
+    [
+     275455,
+     280461
+    ],
+    [
+     280461,
+     284020
+    ],
+    [
+     284020,
+     288082
+    ],
+    [
+     288082,
+     292714
+    ],
+    [
+     292714,
+     296330
+    ],
+    [
+     296330,
+     300511
+    ],
+    [
+     300511,
+     303937
+    ],
+    [
+     303937,
+     308420
+    ],
+    [
+     308420,
+     313064
+    ],
+    [
+     313064,
+     317387
+    ],
+    [
+     317387,
+     322217
+    ],
+    [
+     322217,
+     326105
+    ],
+    [
+     326105,
+     330633
+    ],
+    [
+     330633,
+     334991
+    ],
+    [
+     334991,
+     339325
+    ],
+    [
+     339325,
+     343452
+    ],
+    [
+     343452,
+     348223
+    ],
+    [
+     348223,
+     353170
+    ],
+    [
+     353170,
+     357327
+    ],
+    [
+     357327,
+     361802
+    ],
+    [
+     361802,
+     365264
+    ]
+   ],
+   "points": [
+    [
+     56.6,
+     26.25,
+     0
+    ],
+    [
+     56.591,
+     26.248,
+     3904
+    ],
+    [
+     56.582,
+     26.246,
+     7517
+    ],
+    [
+     56.573,
+     26.244,
+     11971
+    ],
+    [
+     56.564,
+     26.242,
+     15452
+    ],
+    [
+     56.555,
+     26.24,
+     19713
+    ],
+    [
+     56.546,
+     26.238,
+     23687
+    ],
+    [
+     56.537,
+     26.236,
+     27144
+    ],
+    [
+     56.528,
+     26.234,
+     31357
+    ],
+    [
+     56.519,
+     26.232,
+     34780
+    ],
+    [
+     56.51,
+     26.23,
+     38868
+    ],
+    [
+     56.501,
+     26.228,
+     42346
+    ],
+    [
+     56.492,
+     26.226,
+     45858
+    ],
+    [
+     56.483,
+     26.224,
+     49931
+    ],
+    [
+     56.474,
+     26.222,
+     54680
+    ],
+    [
+     56.465,
+     26.22,
+     58248
+    ],
+    [
+     56.456,
+     26.218,
+     61983
+    ],
+    [
+     56.447,
+     26.216,
+     66397
+    ],
+    [
+     56.438,
+     26.214,
+     71350
+    ],
+    [
+     56.429,
+     26.212,
+     75679
+    ],
+    [
+     56.42,
+     26.21,
+     79706
+    ],
+    [
+     56.411,
+     26.208,
+     84706
+    ],
+    [
+     56.402,
+     26.206,
+     88144
+    ],
+    [
+     56.393,
+     26.204,
+     92946
+    ],
+    [
+     56.384,
+     26.202,
+     96793
+    ],
+    [
+     56.375,
+     26.2,
+     100395
+    ],
+    [
+     56.366,
+     26.198,
+     103953
+    ],
+    [
+     56.357,
+     26.196,
+     107831
+    ],
+    [
+     56.348,
+     26.194,
+     112562
+    ],
+    [
+     56.339,
+     26.192,
+     116226
+    ],
+    [
+     56.33,
+     26.19,
+     120563
+    ],
+    [
+     56.321,
+     26.188,
+     124996
+    ],
+    [
+     56.312,
+     26.186,
+     128982
+    ],
+    [
+     56.303,
+     26.184,
+     205200
+    ],
+    [
+     56.294,
+     26.182,
+     208665
+    ],
+    [
+     56.285,
+     26.18,
+     212125
+    ],
+    [
+     56.276,
+     26.178,
+     215831
+    ],
+    [
+     56.267,
+     26.176,
+     220334
+    ],
+    [
+     56.258,
+     26.174,
+     224413
+    ],
+    [
+     56.249,
+     26.172,
+     228300
+    ],
+    [
+     56.24,
+     26.17,
+     232644
+    ],
+    [
+     56.231,
+     26.168,
+     236765
+    ],
+    [
+     56.222,
+     26.166,
+     240629
+    ],
+    [
+     56.213,
+     26.164,
+     245324
+    ],
+    [
+     56.204,
+     26.162,
+     249858
+    ],
+    [
+     56.195,
+     26.16,
+     253628
+    ],
+    [
+     56.186,
+     26.158,
+     257953
+    ],
+    [
+     56.177,
+     26.156,
+     262195
+    ],
+    [
+     56.168,
+     26.154,
+     267026
+    ],
+    [
+     56.159,
+     26.152,
+     271611
+    ],
+    [
+     56.15,
+     26.15,
+     275455
+    ],
+    [
+     56.141,
+     26.148,
+     280461
+    ],
+    [
+     56.132,
+     26.146,
+     284020
+    ],
+    [
+     56.123,
+     26.144,
+     288082
+    ],
+    [
+     56.114,
+     26.142,
+     292714
+    ],
+    [
+     56.105,
+     26.14,
+     296330
+    ],
+    [
+     56.096,
+     26.138,
+     300511
+    ],
+    [
+     56.087,
+     26.136,
+     303937
+    ],
+    [
+     56.078,
+     26.134,
+     308420
+    ],
+    [
+     56.069,
+     26.132,
+     313064
+    ],
+    [
+     56.06,
+     26.13,
+     317387
+    ],
+    [
+     56.051,
+     26.128,
+     322217
+    ],
+    [
+     56.042,
+     26.126,
+     326105
+    ],
+    [
+     56.033,
+     26.124,
+     330633
+    ],
+    [
+     56.024,
+     26.122,
+     334991
+    ],
+    [
+     56.015,
+     26.12,
+     339325
+    ],
+    [
+     56.006,
+     26.118,
+     343452
+    ],
+    [
+     55.997,
+     26.116,
+     348223
+    ],
+    [
+     55.988,
+     26.114,
+     353170
+    ],
+    [
+     55.979,
+     26.112,
+     357327
+    ],
+    [
+     55.97,
+     26.11,
+     361802
+    ],
+    [
+     55.961,
+     26.108,
+     365264
+    ]
+   ]
+  }
+ }
+}

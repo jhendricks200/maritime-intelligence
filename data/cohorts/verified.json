@@ -1,0 +1,182 @@
+[
+  {
+    "imo": 9180281,
+    "cohort": "eopl_floating_storage",
+    "source_name": "HUMANITY",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15729 (vessel registration identification IMO 9180281)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9569621,
+    "cohort": "eopl_floating_storage",
+    "source_name": "STARLA",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15902 (vessel registration identification IMO 9569621)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9357389,
+    "cohort": "eopl_floating_storage",
+    "source_name": "HILDA I",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15058 (vessel registration identification IMO 9357389)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9357729,
+    "cohort": "eopl_floating_storage",
+    "source_name": "DAN",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15908 (vessel registration identification IMO 9357729)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9212905,
+    "cohort": "eopl_floating_storage",
+    "source_name": "HAPPINESS I",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15055 (vessel registration identification IMO 9212905)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9212888,
+    "cohort": "eopl_floating_storage",
+    "source_name": "HEDY",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15061 (vessel registration identification IMO 9212888)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9569669,
+    "cohort": "eopl_floating_storage",
+    "source_name": "DORENA",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15906 (vessel registration identification IMO 9569669)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9356593,
+    "cohort": "nitc_ballast",
+    "source_name": "DREAM II",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15043 (vessel registration identification IMO 9356593)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9218478,
+    "cohort": "nitc_ballast",
+    "source_name": "DIAMOND II",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15042 (vessel registration identification IMO 9218478)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9357183,
+    "cohort": "nitc_ballast",
+    "source_name": "HUGE",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 15054 (vessel registration identification IMO 9357183)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9569695,
+    "cohort": "nitc_ballast",
+    "source_name": "DIONA",
+    "sources": [
+      {
+        "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+        "authority": "OFAC",
+        "record_id": "SDN ID 25729 (vessel registration identification IMO 9569695)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO is explicitly present in this archived OFAC SDN vessel record. The source name is reproduced as recorded and is not asserted to be current. This record alone does not establish a cohort label, current sanctions status, voyage, cargo, Iran flag, ballast state, or reported location."
+  },
+  {
+    "imo": 9353113,
+    "cohort": "laconian",
+    "source_name": "Kavya (formerly Hana)",
+    "sources": [
+      {
+        "url": "https://eur-lex.europa.eu/eli/reg/2014/833/2026-07-17/eng/html",
+        "authority": "European Union",
+        "record_id": "Regulation (EU) No 833/2014, Annex XLII, entry 5 (IMO 9353113)",
+        "retrieved_at": "2026-09-19T16:30:02Z"
+      }
+    ],
+    "resolution": "verified",
+    "note": "IMO appears exactly in this consolidated snapshot dated 2026-07-17. The entry names Kavya (formerly Hana), not JUN MA, and gives the listed transport/practice grounds under Article 3s(2)(b); it does not establish JUN MA as a current or former name, current designation status, or any voyage, cargo, flag, ballast state, or reported location."
+  }
+]

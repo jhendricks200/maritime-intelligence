@@ -1,0 +1,123 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  frontend:
+    name: Frontend (check, build, test, audit)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+      - run: npm test
+      - run: npm audit --audit-level=low
+
+  backend:
+    name: Backend (ruff, pytest on PostGIS, pip-audit)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    services:
+      timescaledb:
+        # Same image and credentials as docker-compose.yml / backend/.env.example.
+        image: timescale/timescaledb-ha:pg16
+        env:
+          POSTGRES_USER: shiptracker
+          POSTGRES_PASSWORD: shiptracker
+          POSTGRES_DB: shiptracker
+        ports:
+          - 5433:5432
+        options: >-
+          --health-cmd "pg_isready -U shiptracker -d shiptracker"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      DATABASE_URL: postgresql://shiptracker:shiptracker@localhost:5433/shiptracker
+      # Enables the real-PostGIS test paths (tests skip DB coverage without it).
+      TEST_POSTGIS_DATABASE_URL: postgresql://shiptracker:shiptracker@localhost:5433/shiptracker
+      MOCK_AIS: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.12"
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Install dependencies
+        run: uv sync --locked --extra dev
+
+      - name: Ruff
+        run: uv run ruff check .
+
+      - name: Enable PostGIS / TimescaleDB extensions
+        # Tests create temp tables with geography columns but do not bootstrap
+        # extensions themselves (db.init_schema does that at app startup).
+        run: >-
+          psql "$TEST_POSTGIS_DATABASE_URL" -v ON_ERROR_STOP=1
+          -c "CREATE EXTENSION IF NOT EXISTS postgis;"
+          -c "CREATE EXTENSION IF NOT EXISTS timescaledb;"
+
+      - name: Pytest
+        run: uv run pytest -q -rs
+
+      - name: pip-audit
+        run: |
+          uv export --locked --no-hashes --all-extras --no-emit-project --format requirements-txt -o req.txt
+          uvx pip-audit -r req.txt
+          rm -f req.txt
+
+  secrets:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install gitleaks v8.30.1 (SHA-256 verified)
+        run: |
+          curl -fsSL "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz" -o /tmp/gitleaks.tar.gz
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  /tmp/gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf /tmp/gitleaks.tar.gz -C /usr/local/bin gitleaks
+          rm -f /tmp/gitleaks.tar.gz
+          gitleaks version
+
+      - name: Scan full git history and working tree
+        run: |
+          COMMITS=$(git rev-list --count HEAD)
+          echo "Repository commit count: $COMMITS"
+          test "$COMMITS" -ge 1
+          gitleaks git --no-banner --redact --verbose
+          gitleaks dir . --no-banner --redact --verbose
