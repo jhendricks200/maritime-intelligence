@@ -1,16 +1,26 @@
-# Maritime Intelligence
+# Ship Tracker
 
-Maritime AIS ingestion, IMO-based vessel identity verification, geospatial anomaly detection, and source-attributed evidence packaging, paired with an interactive review interface focused on the Strait of Hormuz.
+Ship Tracker compares the names tankers broadcast over AIS in the Strait of Hormuz with the US Treasury's OFAC sanctions list, matching on the IMO hull number rather than the name. In two recording windows (8 to 12 December 2026, about 94 hours in total) it heard 16 OFAC-listed tankers, and 12 of them broadcast a name different from their OFAC listing. Every case file says what the records show and where the evidence stops.
 
-> **Repository scope:** This clean release ships source code, validated watchlist definitions (`watchlist.yaml`), and a reproducible synthetic demo generator (`SYN ...` vessels). Real AIS recordings, OFAC listing extracts, and investigative evidence bundles are intentionally excluded until data redistribution rights are confirmed. Python package imports remain under `ship_tracker` (`backend/ship_tracker/`).
+The case files in the public demo are written by a fixed template from each ship's facts. No AI model writes them.
+
+**Watch the 45-second demo:** [johnh.ai](https://johnh.ai/) (first project on the page).
+
+> **Repository scope:** This repository ships the source code, the validated watchlist (`watchlist.yaml`) and a synthetic demo generator (`SYN ...` vessels). Real AIS recordings, OFAC listing extracts and evidence bundles are not included. The Python package is `ship_tracker` (`backend/ship_tracker/`).
+
+| Opening ship | Fleet comparison |
+| --- | --- |
+| ![One tanker broadcasting as EL NEO, listed by OFAC as BENEDICT](docs/screenshots/opening.jpg) | ![The 16 OFAC-listed tankers with their broadcast names](docs/screenshots/fleet.jpg) |
+| **Anchorage group** | **Case file** |
+| ![Seven listed tankers reporting at anchor off Sharjah, UAE](docs/screenshots/anchorage.jpg) | ![The EL NEO case file with a source link under every sentence](docs/screenshots/case-file.jpg) |
+
+Screenshots are frames from the demo video, taken from the real case set. AIS data: AISHub contributors via Open Waters AIS. Sanctions: OFAC SDN. Map: OpenFreeMap, © OpenMapTiles, © OpenStreetMap contributors.
 
 ---
 
-## Demo Walkthrough (45-Second Portfolio Video)
+## Demo Walkthrough (45-Second Video)
 
-> **Media status:** *Video placeholder — the 45-second portfolio recording captured from the real Hormuz case set is withheld from this repository until AIS source redistribution terms are confirmed.*
-
-When published, the 45-second walkthrough demonstrates four views rendered directly by the built Svelte + MapLibre frontend from the read-only public API:
+The [45-second walkthrough](https://johnh.ai/) shows four views rendered by the built Svelte + MapLibre frontend from the read-only public API:
 
 1. **Opening vessel identity comparison (`0s–12s`):** Frames a single OFAC-listed tanker over the Strait of Hormuz, surfacing the permanent 7-digit IMO number alongside its `"OFAC listing"` name vs. broadcast `"AIS name"`, MMSI country code caveat, recording window dates (`Replay`), and non-interpolated track gaps.
 2. **Fleet-wide comparison (`12s–29s`):** Lists all 16 OFAC-listed tankers detected during the recording windows side by side with their broadcast AIS identities, highlighting name discrepancies and landlocked MMSI MID codes without claiming when or why any difference occurred.
@@ -23,7 +33,7 @@ To run the exact same interface locally with labelled synthetic vessels (`SYN AL
 
 ## Project Overview
 
-Maritime Intelligence separates **private investigative collection** from an **isolated public demonstration surface**:
+Ship Tracker separates **private collection** from an **isolated public demonstration surface**:
 
 - **Private research & ingestion pipeline (`ship_tracker`, `api_only`):** Connects to live AIS WebSockets (AISStream.io) and offline raw frame probes (Open Waters AIS), resolves mutable MMSIs and vessel names to checksum-verified IMO hull numbers in TimescaleDB/PostGIS, runs spatial/temporal anomaly detectors, polls Global Fishing Watch (GFW) v3 events and SAR grid summaries, queries Copernicus Sentinel catalogue metadata, and exports SHA-256-checksummed evidence bundles (`event.json`, `track.geojson`, `timeline.md`, `scene_request.json`, `manifest.json`).
 - **Public read-only review API & UI (`public_api`, `frontend/`):** Exposes only four `GET` endpoints over pre-generated identity case packs (plus health checks), strips background vessels and private identifiers, withholds real vessel coordinates by default (`PUBLIC_POSITIONS=withheld`), rejects review writes with HTTP `405`, and renders every claim with explicit source provenance and analytical caveats.
